@@ -4,7 +4,6 @@
 * Collecting Reddit Data
 * Creating graph from data
 * Viewing node data
-* Using the plot function
 * FAQ
 
 ## General Requirements
