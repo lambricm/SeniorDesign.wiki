@@ -131,8 +131,6 @@ Note: If you do not give it an option, it will not graph. -g_nx is reccommended 
 
 ### Running the Program - Node Data
 
-NOTE: This file has been put in another repository because it can be used as a stand-alone script. I will add the link when the repo is successfully uploaded. (Hopefully soon!)
-
 If you output a networkx binary file, a JSON file describing the nodes should have also been output as:
 
 ```
